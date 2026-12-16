@@ -58,7 +58,7 @@ React (web) and React Native (iOS and Android).
 ## Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=apple,vscode,androidstudio,figma,postman,npm,bash&theme=dark" alt="macOS, VS Code, Android Studio, Figma, Postman, npm, Bash" />
+  <img src="https://skillicons.dev/icons?i=apple,vscode,xcode,androidstudio,figma,postman,n8n,npm,bash&theme=dark" alt="macOS, VS Code, Xcode, Android Studio, Figma, Postman, n8n, npm, Bash" />
 </p>
 
 ## Currently learning
